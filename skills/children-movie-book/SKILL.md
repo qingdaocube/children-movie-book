@@ -3,7 +3,7 @@ name: children-movie-book
 description: 将本地影片制作成适合儿童共读的电影截图故事书。用于全片剧情研究、字幕对时、逐页选帧、儿童旁白和可打印 PDF、可编辑 Word 排版。
 ---
 
-# 儿童电影书
+# 儿童电影书 · Children's Movie Book
 
 ## 最高优先级：儿童心理与儿童安全
 
