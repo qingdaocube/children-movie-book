@@ -1,4 +1,4 @@
-# Make a movie picture book
+# Children's Movie Book
 
 ## Highest priority: children's emotional well-being and safety
 
@@ -8,7 +8,7 @@ Apply this rule from the page outline through final review. The reader's develop
 - **Review stills, visible subtitles and narration together.** For a dangerous act, look for a moment of asking for help, reaching out or recovering. Omit steps a child could copy. When a character is humiliated, describe the impact without turning the insult into a line to repeat aloud.
 - **Review every spread before delivery.** Replace unsuitable stills, rewrite misleading narration and remove imitable details, then check the revised sequence. If a central theme may overwhelm the intended reader, identify it for the caregiver and explain where reading together could help.
 
-Use the language, reading age, paper size and page budget requested by the family. Where unspecified, start with portrait A4, three landscape stills per page and an 80-page budget. Use character names from the local release. Complete the whole book directly unless a sample was requested.
+Build each book around the child who will read it. Use the language, reading age, paper size and page budget requested by the family. Where unspecified, start with portrait A4, three landscape stills per page and an 80-page budget. Use character names from the local release. Complete the whole book directly unless a sample was requested.
 
 ## Read to the ending before planning the opening
 
