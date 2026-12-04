@@ -1,8 +1,8 @@
-# 儿童电影书 · Movie Picture Book
+# 儿童电影书 · Children's Movie Book
 
 简体中文 · [English](README.en.md)
 
-An agent skill that turns movie stills and subtitles into printable picture books for kids.
+The children-movie-book agent skill turns movie stills and subtitles into picture books for children to read with their families.
 
 用电影截图和字幕制作适合亲子共读的儿童绘本。
 
