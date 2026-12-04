@@ -1,8 +1,8 @@
-# Children's Movie Books
+# Children's Movie Book
 
 [简体中文](README.md) · English
 
-Turn a movie into a picture book you can read aloud together. Each page pairs three landscape stills with a short passage. You get a print-ready PDF and an editable Word document.
+Use the children-movie-book agent skill to turn a favorite movie into a picture book for your child. Read it aloud together, one scene at a time. Each page pairs three landscape stills with a short passage. You get a print-ready PDF and an editable Word document.
 
 ## How this started
 
