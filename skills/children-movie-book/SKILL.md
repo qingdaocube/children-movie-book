@@ -79,3 +79,14 @@ For English requests, follow the [English workflow](WORKFLOW.en.md).
 
 以「片名-儿童电影书」命名 PDF 和 Word。公开分享时只收录制作方法。
 
+## A4 装订封面
+
+为每部影片另存一份单页封面 PDF，并给有正文的书导出含封面版。先按片名、年份、版本核对官方作品页或发行方海报。也可使用 tinyMediaManager 已保存的 poster.jpg，或按对应影片的 TMDB ID 选取竖版原图。保留本地原图及来源；只有搜索缩略图时继续查找大图。
+
+安装 Pillow、reportlab、pypdf 后运行：
+
+```sh
+python scripts/cover.py poster.jpg cover.pdf --book original.pdf --combined with-cover.pdf
+```
+
+已有纸书可省略最后两个选项，单独打印封页。脚本等比铺满竖向 A4，居中裁边。先看裁后片名、人物和书脊附近是否完整，裁切影响内容时另选海报或预排成 A4。检查合订版比正文多一页，第一页为封面，正文顺序及页码沿用原版。公开仓库只提交制作方法和脚本。
